@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <rect width="256" height="256" rx="32" fill="#1a1a2e"/>
+  <circle cx="128" cy="100" r="50" fill="#e94560"/>
+  <rect x="88" y="160" width="80" height="60" rx="8" fill="#e94560"/>
+  <text x="128" y="115" font-family="Arial, sans-serif" font-size="48" font-weight="bold" fill="white" text-anchor="middle">BT</text>
+</svg>

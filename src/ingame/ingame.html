@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BaronTactics - Overlay</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: transparent;
+      overflow: hidden;
+    }
+
+    .overlay-container {
+      background-color: rgba(26, 26, 46, 0.9);
+      border-radius: 8px;
+      padding: 12px 16px;
+      border: 1px solid rgba(233, 69, 96, 0.5);
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      cursor: move;
+    }
+
+    .recording-indicator {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .rec-dot {
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      background-color: #6c6c6c;
+    }
+
+    .rec-dot.recording {
+      background-color: #e94560;
+      animation: pulse 1s infinite;
+    }
+
+    @keyframes pulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.5; }
+    }
+
+    .rec-text {
+      font-size: 14px;
+      font-weight: 600;
+      color: #ffffff;
+    }
+
+    .rec-timer {
+      font-size: 14px;
+      color: #a0a0a0;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .hidden {
+      display: none !important;
+    }
+  </style>
+</head>
+<body>
+  <div class="overlay-container" id="overlay">
+    <div class="recording-indicator">
+      <span class="rec-dot" id="rec-dot"></span>
+      <span class="rec-text" id="rec-text">READY</span>
+    </div>
+    <span class="rec-timer" id="rec-timer">00:00</span>
+  </div>
+</body>
+</html>
